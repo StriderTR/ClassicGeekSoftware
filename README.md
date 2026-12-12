@@ -15,7 +15,7 @@ This repository holds the website itself. The website has descriptions, screensh
 | Program | Platform |
 |---|---|
 | [GeoClock 99/4A](https://github.com/StriderTR/GeoClock) | TI-99/4A |
-| Yahtzee 99 | TI-99/4A with Pico9918 or F18A |
+| [Yahtzee 99](https://github.com/StriderTR/Yahtzee99) | TI-99/4A with Pico9918 or F18A |
 | Christmas Pico9918/F18A Demo | TI-99/4A with Pico9918 or F18A |
 | PicoPEB Windows File Transfer GUI | Windows 10/11 and TI-99/4A |
 | Texas Hangman 99 | TI-99/4A with Pico9918 or F18A |
