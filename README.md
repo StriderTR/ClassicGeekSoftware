@@ -19,7 +19,7 @@ This repository holds the website itself. The website has descriptions, screensh
 | [Christmas Pico9918/F18A Demo](https://github.com/StriderTR/XMAS99) | TI-99/4A with Pico9918 or F18A |
 | [PicoPEB Windows File Transfer GUI](https://github.com/StriderTR/PPEBTransfer) | Windows 10/11 and TI-99/4A |
 | [Texas Hangman 99](https://github.com/StriderTR/TexasHangman99) | TI-99/4A with Pico9918 or F18A |
-| Wizard's Hangman (coming soon) | TI-99/4A with Pico9918 or F18A |
+| [Wizard's Hangman](https://github.com/StriderTR/WizardsHangman) | TI-99/4A with Pico9918 or F18A |
 | Retro Tracker (coming soon) | Windows |
 
 More to come!
