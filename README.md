@@ -21,6 +21,7 @@ This repository holds the website itself. The website has descriptions, screensh
 | [Texas Hangman 99](https://github.com/StriderTR/TexasHangman99) | TI-99/4A with Pico9918 or F18A |
 | [Wizard's Hangman](https://github.com/StriderTR/WizardsHangman) | TI-99/4A with Pico9918 or F18A |
 | [Retro Tracker](https://github.com/StriderTR/RetroTracker) | Windows |
+| [Christmas Fireside](https://github.com/StriderTR/ChristmasFireside) | Windows 10 |
 
 More to come!
 
